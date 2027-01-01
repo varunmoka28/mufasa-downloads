@@ -1,0 +1,3 @@
+eb0aef35b6bc51ab19b927fc7b6d2cbd0d1d18858eff74723783ce2d6d2a112c  3-Musketeers-1.6.3-build19-mac-preview.dmg
+6db12632afc93bb4b864ba16d2affb609d8f0ff2d803eb6da06838096ec2066c  3-Musketeers-1.8.4-Windows-preview-Setup.exe
+d897ed34a2e1d56b3fbcc49607d011dc2c1cd605c22a32cb98aa870bf184fac3  3-Musketeers-1.8.4-Windows-preview-portable.zip

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "review_id": "541773bd-e025-403b-b50d-a3253a48d3b1",
+  "reviewed_at": "2027-01-01T20:22:24Z",
+  "status": "approved",
+  "release_tag": "preview-2027-01-01-v2",
+  "assets": [
+    {
+      "name": "3-Musketeers-1.6.3-build19-mac-preview.dmg",
+      "size": 9227601,
+      "sha256": "eb0aef35b6bc51ab19b927fc7b6d2cbd0d1d18858eff74723783ce2d6d2a112c"
+    },
+    {
+      "name": "3-Musketeers-1.8.4-Windows-preview-Setup.exe",
+      "size": 2270720,
+      "sha256": "6db12632afc93bb4b864ba16d2affb609d8f0ff2d803eb6da06838096ec2066c"
+    },
+    {
+      "name": "3-Musketeers-1.8.4-Windows-preview-portable.zip",
+      "size": 908847,
+      "sha256": "d897ed34a2e1d56b3fbcc49607d011dc2c1cd605c22a32cb98aa870bf184fac3"
+    }
+  ]
+}
