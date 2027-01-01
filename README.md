@@ -1,0 +1,69 @@
+# Mufasa
+
+<p align="center"><img src="assets/mufasa.png" alt="Mufasa, the ginger tabby, rendered by the actual cat engine" width="270"></p>
+
+**A little desktop companion with a big personality.** Meet Mufasa, a tiny ginger cat who follows your pointer, plays, naps, and reacts to your movements.
+
+## Download
+
+The Mac 1.6.2 build 18 and Windows 1.8.3 native candidates passed hosted native package checks. Public native downloads are not available yet. Do not download an installer from an unofficial mirror.
+
+**[Play online](https://dolly-mufasa.vercel.app)** — no sign-in or installation required. The web theatre also stars Summer and Iris.
+
+<!-- MAINTAINER: replace the availability sentence only after verified release assets are uploaded. Use real GitHub Release URLs for the exact assets, not repository source archives or placeholder links. See release handoff. -->
+
+## How to install
+
+**Mac:** macOS 14+ (Apple Silicon and Intel). Download the official DMG when released, verify the SHA-256 checksum, and quit any other cursor app. Open the DMG and copy the app into a separate folder if an existing app has the same name. Launch normally and use the menu bar icon to open settings. Never overwrite another installation.
+
+**Windows:** Windows 10/11, .NET Framework 4.8 (hosted x64 tested). Download the official setup when released and verify SHA-256. Quit the old cursor companion, run Setup.exe normally and open Studio from the system tray. For the portable ZIP, extract into a separate folder and run the executable with its adjacent configuration file.
+
+Do not bypass macOS Gatekeeper, Windows SmartScreen or other security warnings. Preview builds are not equivalent to notarized/signed releases; physical user acceptance remains a separate gate.
+
+## How to play
+
+| Action | Mac | Windows / web |
+|---|---|---|
+| Follow / release the pointer | Menu bar → Settings → Cats & mouse | Windows tray/Studio; web Follow me |
+| Set size | Individual size slider; Option-scroll where applicable | Windows size slider; web More → Size |
+| Pause | Quiet/power settings or menu on/off | Windows Ctrl+Alt+Shift+C; web Quiet mode |
+| Play | Choose idle toy; throw or recall desktop yarn | Windows tray yarn; web throw yarn, meow, purr, stretch, nap |
+| Customize | Appearance and per-cat settings | Windows Studio; web character controls |
+
+The native app moves on your actual desktop; the website is a browser-only playground. Web characters and native desktop roster may differ.
+
+## Character & features
+
+<p align="center"><img src="assets/roster-mac.png" alt="Actual Mac settings showing One cat, Two cats and Three cats" width="460"></p>
+<p align="center"><small>Native Mac settings snapshot from 1.6.1 build 17; the current roster controls remain the same.</small></p>
+
+- Select One, Two or Three cats: Mufasa alone, Mufasa with Summer or Iris, or all three. New installations start with all three and Mufasa in control. Keep each cat's appearance and size separate.
+
+- Customize coat patterns and colors, eyes, face, ears, body, tail, outline, fluff, speech and accessories, with platform-specific controls.
+- Idle toys: yarn, wind-up mouse, feather, plush fish, random toy or nothing. Throw and recall desktop yarn.
+- Mac companion controls include personal space, optional roaming, quiet and power behavior, naps and reminders. Mufasa can enjoy solo enrichment/rest when released; social rituals need at least two active cats. See the app settings for supported options.
+- Mac retains 28 optional motion reactions (idle, sleep/time, mouse and Mac events) and 12 audio controls with 60 WAV resources. Windows and web behavior is not identical.
+
+## Customize your own cat with a coding assistant
+
+This repository is for **release downloads only**. It does not contain the source code. If you have an authorized source checkout, use this prompt in that separate workspace:
+
+```text
+In an isolated app copy/worktree, make an optional original look for my
+cat based on this description or a reference I own: [name, coat,
+markings, eyes, body, collar, personality]. Inspect current style
+definitions, renderer, rig, settings and tests first. Show which Mac and
+Windows files change; preserve permanent style IDs, existing settings,
+other cats and pointer behavior. Use only supported options and flag
+platform differences. Give the app its own identity and storage.
+Build disposable-profile previews and engine-rendered stills. Verify
+clipping, animation, relaunch persistence and normal pointer restore.
+Report tests and limitations. Do not install, publish or alter my running
+app. Use only artwork I have permission to reproduce.
+```
+
+## Credits
+
+Built on [Cat Cursor](https://github.com/brocketdesign/cat-cursor) by **brocketdesign**, whose original artwork, rig and movement make this possible. The upstream project credits [bitan paul](https://x.com/bitan_builds/status/2136065279038029899) for the idea.
+
+Mac: Swift, AppKit, Metal, AVFoundation. Windows: C#, WPF/WinForms, .NET Framework and Direct3D. Web: HTML/CSS/JavaScript with WebGL and lightweight fallback. No upstream license is asserted by this download page.
