@@ -34,6 +34,10 @@ Do not bypass macOS Gatekeeper, Windows SmartScreen or other security warnings. 
 
 The native app moves on your actual desktop; the website is a browser-only playground. Web characters and native desktop roster may differ.
 
+## Meet the cats
+
+**Mufasa** — ginger ringleader · **Summer** — brave sidekick · **Iris** — curious observer.
+
 ## Character & features
 
 <p align="center"><img src="assets/roster-mac.png" alt="Actual Mac settings showing One cat, Two cats and Three cats" width="460"></p>
