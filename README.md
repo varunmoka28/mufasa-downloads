@@ -6,13 +6,30 @@
 
 ## Download
 
-- **[DOWNLOAD FOR MAC (.DMG)](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01/3-Musketeers-1.6.2-build18-mac-preview.dmg)** — macOS 14+, Apple Silicon / Intel, version 1.6.2 build 18.
-- **[DOWNLOAD FOR WINDOWS (.EXE)](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01/3-Musketeers-1.8.3-Windows-preview-Setup.exe)** — Windows 10/11, .NET Framework 4.8, version 1.8.3 (hosted x64 tested).
-- [Windows portable ZIP](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01/3-Musketeers-1.8.3-Windows-preview-portable.zip) · [SHA-256 checksums](SHA256SUMS.txt)
+- **[DOWNLOAD FOR MAC (.DMG)](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01-v2/3-Musketeers-1.6.3-build19-mac-preview.dmg)** — macOS 14+, Apple Silicon / Intel, version 1.6.3 build 19.
+- **[DOWNLOAD FOR WINDOWS (.EXE)](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01-v2/3-Musketeers-1.8.4-Windows-preview-Setup.exe)** — Windows 10/11, .NET Framework 4.8, version 1.8.4 (hosted x64 tested).
+- [Windows portable ZIP](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01-v2/3-Musketeers-1.8.4-Windows-preview-portable.zip) · [SHA-256 checksums](SHA256SUMS.txt)
 
 **Tested previews, not stable signed releases:** Mac is ad-hoc signed/not notarized; Windows is unsigned. Hosted native and packaging tests passed; physical owner acceptance remains pending. Do not bypass security warnings.
 
 **[Play online](https://dolly-mufasa.vercel.app)** — no sign-in or installation required. The web theatre also stars Summer and Iris.
+
+[Previous tested preview (Mac 1.6.2 / Windows 1.8.3)](https://github.com/varunmoka28/mufasa-downloads/releases/tag/preview-2027-01-01) remains available for rollback.
+
+## Already have Mufasa? Get the update
+
+Download the new preview above once and verify its checksum. Earlier versions did not contain an update checker, so this first upgrade has to be manual. Quit the old companion before starting the new one.
+
+- **Mac:** keep a backup of the existing Mufasa app and its settings. Open the verified DMG normally and choose a separate folder for the new copy; do not overwrite or launch a different Cat Cursor installation. The Mufasa identity is unchanged, so do not run the old and new copies together. Stop if Gatekeeper warns you.
+- **Windows:** quit 3 Musketeers, run the verified Setup normally, and accept the explicit update confirmation only for the recognized existing 3 Musketeers installation. Setup retains the previous app files in a backup folder and leaves settings in place. If Setup cannot recognize the older installation, stop; do not force a replacement. For the portable ZIP, extract into a new folder and retain the prior copy. Stop if SmartScreen or another protection warns you.
+
+### Future update notices (optional)
+
+**Mac:** the menu bar icon → **Updates…**, then **Check Now** for a one-time check or **Turn On** to opt into automatic notices. Use **Turn Off** to disable them. The application menu also has **Check for updates…** and **Update notifications…**.
+
+**Windows:** the system tray icon → **Check for updates…** for a one-time check, or **Automatic update notices…** and confirm to enable them; use that menu item again to turn them off.
+
+Automatic notices are off by default. When enabled, the app checks public GitHub release metadata at most once per day while open; it does not send personal settings or identifiers. GitHub receives the ordinary network request. A new preview may prompt you to open the official public downloads page, skip that version, or close the notice. It never downloads or installs a new app automatically. Installed copies of these builds still require your explicit manual installation, including normal OS security checks.
 
 ## How to install
 
@@ -24,7 +41,7 @@ Do not bypass macOS Gatekeeper, Windows SmartScreen or other security warnings. 
 
 ## Install with Claude Code
 
-On your own Mac or Windows PC (not a cloud-only session), open Claude Code and paste:
+On your own Mac or Windows PC, open Claude Code in a **local** session (Claude Desktop Code, if available, or Claude Code CLI, not a cloud-only session) and paste:
 
 ```text
 Clone https://github.com/varunmoka28/mufasa-downloads.git into a new folder
