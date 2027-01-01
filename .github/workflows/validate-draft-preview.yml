@@ -1,0 +1,52 @@
+name: Validate draft preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      candidate_tag:
+        description: New prospective draft release tag; not the existing preview
+        required: true
+        type: string
+      draft_release_id:
+        description: Numeric GitHub draft release ID
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Validate approved draft artifacts without publishing
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE_TAG: ${{ inputs.candidate_tag }}
+          DRAFT_ID: ${{ inputs.draft_release_id }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REPOSITORY" == "varunmoka28/mufasa-downloads" ]]
+          [[ "$DRAFT_ID" =~ ^[1-9][0-9]{0,18}$ ]]
+          python3 -c 'from scripts.validate_preview import validate_tag; import os; validate_tag(os.environ["CANDIDATE_TAG"])'
+          work="$(mktemp -d)"
+          trap 'rm -rf -- "$work"' EXIT
+          mkdir "$work/assets"
+          gh api "repos/$GITHUB_REPOSITORY/releases/$DRAFT_ID" > "$work/draft.json"
+          args=(--tag "$CANDIDATE_TAG"
+                --receipt "release-candidates/$CANDIDATE_TAG/parity-receipt.json"
+                --checksums "release-candidates/$CANDIDATE_TAG/SHA256SUMS.txt")
+          python3 scripts/validate_preview.py plan "${args[@]}" --metadata "$work/draft.json" > "$work/plan.tsv"
+          while IFS=$'\t' read -r asset_id asset_name; do
+            gh api "repos/$GITHUB_REPOSITORY/releases/assets/$asset_id" \
+              -H 'Accept: application/octet-stream' > "$work/assets/$asset_name"
+          done < "$work/plan.tsv"
+          gh api "repos/$GITHUB_REPOSITORY/releases/$DRAFT_ID" > "$work/current-draft.json"
+          python3 scripts/validate_preview.py plan "${args[@]}" --metadata "$work/current-draft.json" > "$work/current-plan.tsv"
+          cmp "$work/plan.tsv" "$work/current-plan.tsv"
+          python3 scripts/validate_preview.py check "${args[@]}" --metadata "$work/current-draft.json" --assets-dir "$work/assets"
