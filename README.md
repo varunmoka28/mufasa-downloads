@@ -22,6 +22,21 @@
 
 Do not bypass macOS Gatekeeper, Windows SmartScreen or other security warnings. Preview builds are not equivalent to notarized/signed releases; physical user acceptance remains a separate gate.
 
+## Install with Claude Code
+
+On your own Mac or Windows PC (not a cloud-only session), open Claude Code and paste:
+
+```text
+Clone https://github.com/varunmoka28/mufasa-downloads.git into a new folder
+on my intended local computer. Read .claude/skills/mufasa-install/SKILL.md
+and follow its exact verified preview installation guide. Confirm my OS
+and destination, ask before downloading or installing, preserve other
+apps and settings, and STOP if any security warning appears. Never bypass
+the warning. If you cannot access my physical computer, explain and stop.
+```
+
+Or clone the repository, open Claude Code inside it, and invoke **/mufasa-install**. [Read the instructions](.claude/skills/mufasa-install/SKILL.md) · [Download skill ZIP](skills/mufasa-install.zip) (text only; upload where Claude custom skills are supported). Claude Code/Cowork access depends on your plan and local computer access. [Claude skills help](https://support.claude.com/en/articles/12512180-use-skills-in-claude). This does not bypass Gatekeeper or SmartScreen.
+
 ## How to play
 
 | Action | Mac | Windows / web |
