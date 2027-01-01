@@ -6,17 +6,19 @@
 
 ## Download
 
-The Mac 1.6.2 build 18 and Windows 1.8.3 native candidates passed hosted native package checks. Public native downloads are not available yet. Do not download an installer from an unofficial mirror.
+- **[DOWNLOAD FOR MAC (.DMG)](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01/3-Musketeers-1.6.2-build18-mac-preview.dmg)** — macOS 14+, Apple Silicon / Intel, version 1.6.2 build 18.
+- **[DOWNLOAD FOR WINDOWS (.EXE)](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01/3-Musketeers-1.8.3-Windows-preview-Setup.exe)** — Windows 10/11, .NET Framework 4.8, version 1.8.3 (hosted x64 tested).
+- [Windows portable ZIP](https://github.com/varunmoka28/mufasa-downloads/releases/download/preview-2027-01-01/3-Musketeers-1.8.3-Windows-preview-portable.zip) · [SHA-256 checksums](SHA256SUMS.txt)
+
+**Tested previews, not stable signed releases:** Mac is ad-hoc signed/not notarized; Windows is unsigned. Hosted native and packaging tests passed; physical owner acceptance remains pending. Do not bypass security warnings.
 
 **[Play online](https://dolly-mufasa.vercel.app)** — no sign-in or installation required. The web theatre also stars Summer and Iris.
 
-<!-- MAINTAINER: replace the availability sentence only after verified release assets are uploaded. Use real GitHub Release URLs for the exact assets, not repository source archives or placeholder links. See release handoff. -->
-
 ## How to install
 
-**Mac:** macOS 14+ (Apple Silicon and Intel). Download the official DMG when released, verify the SHA-256 checksum, and quit any other cursor app. Open the DMG and copy the app into a separate folder if an existing app has the same name. Launch normally and use the menu bar icon to open settings. Never overwrite another installation.
+**Mac:** macOS 14+ (Apple Silicon and Intel). Download the Mac DMG, verify the SHA-256 checksum, and quit any other cursor app. Open the DMG and copy the app into a separate folder if an existing app has the same name. Launch normally and use the menu bar icon to open settings. Never overwrite another installation.
 
-**Windows:** Windows 10/11, .NET Framework 4.8 (hosted x64 tested). Download the official setup when released and verify SHA-256. Quit the old cursor companion, run Setup.exe normally and open Studio from the system tray. For the portable ZIP, extract into a separate folder and run the executable with its adjacent configuration file.
+**Windows:** Windows 10/11, .NET Framework 4.8 (hosted x64 tested). Download Windows Setup.exe and verify SHA-256. Quit the old cursor companion, run Setup.exe normally and open Studio from the system tray. For the portable ZIP, extract into a separate folder and run the executable with its adjacent configuration file.
 
 Do not bypass macOS Gatekeeper, Windows SmartScreen or other security warnings. Preview builds are not equivalent to notarized/signed releases; physical user acceptance remains a separate gate.
 
